@@ -63,8 +63,12 @@ audio { display: block; inline-size: 100%; max-inline-size: 34rem; }
 .comparison article { padding: .9rem 1rem; border: 1px solid var(--line); border-radius: .7rem; background: var(--white); }
 .comparison p:last-child { margin-block-end: 0; }
 blockquote { margin-inline: 0; margin-block-end: .75rem; padding-inline-start: .85rem; border-inline-start: 3px solid var(--line); color: var(--muted); }
+.transcript-lines { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 1.8rem; }
+.transcript-lines article { padding-block: .85rem; border-top: 1px solid var(--line); }
+.transcript-lines h3 { margin-block-end: .25rem; font-size: .98rem; }
+.transcript-lines p { margin-block-end: 0; color: var(--muted); }
 .offer { padding: clamp(1rem, 4vw, 1.8rem); margin-block-end: 2rem; border-radius: .75rem; background: var(--tint); }
 @media (max-width: 46rem) {
-  .hero, .items, .split, .faq-list { grid-template-columns: minmax(0, 1fr); }
+  .hero, .items, .split, .faq-list, .transcript-lines { grid-template-columns: minmax(0, 1fr); }
   .hero h1 { text-wrap: balance; }
 }
